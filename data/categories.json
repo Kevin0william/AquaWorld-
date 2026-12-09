@@ -1,0 +1,758 @@
+{
+    "AQUARIUM": {
+        "label": "Aquariums",
+        "description": "Découvrez les aquariums et les solutions complètes pour créer votre propre univers aquatique.",
+        "image": "https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=1000&q=85",
+        "imageAlt": "Aquarium tropical avec poissons",
+        "subcategories": [{
+                "id": "AQUARIUM_COMPLET",
+                "label": "Aquariums complets",
+                "description": "Aquariums équipés avec filtration et éclairage."
+            },
+            {
+                "id": "AQUARIUM_NU",
+                "label": "Aquariums seuls",
+                "description": "Cuves et aquariums sans équipement."
+            },
+            {
+                "id": "NANO_AQUARIUM",
+                "label": "Nano-aquariums",
+                "description": "Petits aquariums pour espaces réduits et projets aquatiques miniatures."
+            },
+            {
+                "id": "AQUARIUM_AQUASCAPING",
+                "label": "Aquariums aquascaping",
+                "description": "Aquariums conçus pour les compositions végétales et paysages naturels."
+            },
+            {
+                "id": "AQUARIUM_MARIN",
+                "label": "Aquariums marins",
+                "description": "Aquariums dédiés aux environnements marins."
+            },
+            {
+                "id": "AQUARIUM_RECIFAL",
+                "label": "Aquariums récifaux",
+                "description": "Installations spécialisées pour les coraux et la vie récifale."
+            },
+            {
+                "id": "PALUDARIUM",
+                "label": "Paludariums",
+                "description": "Environnements associant espaces aquatiques et terrestres."
+            }
+        ],
+        "filters": [{
+                "key": "volume",
+                "label": "Volume",
+                "type": "range",
+                "unit": "L",
+                "priority": 1
+            },
+            {
+                "key": "type",
+                "label": "Type d'aquarium",
+                "type": "select",
+                "options": ["Eau douce", "Eau de mer", "Récifal", "Paludarium"],
+                "priority": 2
+            },
+            {
+                "key": "brand",
+                "label": "Marque",
+                "type": "dynamic",
+                "priority": 3
+            },
+            {
+                "key": "dimensions",
+                "label": "Dimensions",
+                "type": "text",
+                "priority": 4
+            }
+        ]
+    },
+
+    "PLANTE": {
+        "label": "Plantes aquatiques",
+        "description": "Composez un paysage naturel avec une sélection de plantes aquatiques adaptées à votre aquarium.",
+        "image": "https://images.unsplash.com/photo-1530053969600-caed2596d242?auto=format&fit=crop&w=1000&q=85",
+        "imageAlt": "Végétation aquatique",
+        "subcategories": [{
+                "id": "PLANTES_TIGES",
+                "label": "Plantes à tiges",
+                "description": "Plantes verticales pour créer du volume et de la profondeur."
+            },
+            {
+                "id": "PLANTES_ROSETTES",
+                "label": "Plantes en rosettes",
+                "description": "Plantes structurées pour le milieu et le premier plan."
+            },
+            {
+                "id": "PLANTES_RHIZOME",
+                "label": "Plantes à rhizome",
+                "description": "Anubias, Bucephalandra et autres plantes à fixer sur les décors."
+            },
+            {
+                "id": "PLANTES_TAPISSANTES",
+                "label": "Plantes gazonnantes",
+                "description": "Plantes basses pour créer des tapis végétaux."
+            },
+            {
+                "id": "MOUSSES",
+                "label": "Mousses aquatiques",
+                "description": "Mousses pour les racines, les pierres et les compositions naturelles."
+            },
+            {
+                "id": "PLANTES_FLOTTANTES",
+                "label": "Plantes flottantes",
+                "description": "Plantes vivant à la surface de l'eau."
+            },
+            {
+                "id": "PLANTES_IN_VITRO",
+                "label": "Plantes in vitro",
+                "description": "Plantes cultivées en laboratoire et conditionnées en pots."
+            },
+            {
+                "id": "PLANTES_MARECAGEUSES",
+                "label": "Plantes émergées et palustres",
+                "description": "Plantes adaptées aux paludariums et zones humides."
+            }
+        ],
+        "filters": [{
+                "key": "plantType",
+                "label": "Type de plante",
+                "type": "dynamic",
+                "priority": 1
+            },
+            {
+                "key": "difficulty",
+                "label": "Difficulté",
+                "type": "select",
+                "options": ["Débutant", "Intermédiaire", "Avancé"],
+                "priority": 2
+            },
+            {
+                "key": "lightRequirement",
+                "label": "Besoin en lumière",
+                "type": "select",
+                "options": ["Faible", "Moyen", "Élevé"],
+                "priority": 3
+            },
+            {
+                "key": "growthSpeed",
+                "label": "Vitesse de croissance",
+                "type": "select",
+                "options": ["Lente", "Moyenne", "Rapide"],
+                "priority": 4
+            },
+            {
+                "key": "placement",
+                "label": "Emplacement",
+                "type": "select",
+                "options": ["Premier plan", "Plan intermédiaire", "Arrière-plan", "Surface"],
+                "priority": 5
+            }
+        ]
+    },
+
+    "DECORATION": {
+        "label": "Décoration",
+        "description": "Créez des paysages aquatiques uniques avec des matériaux naturels et des éléments décoratifs.",
+        "image": "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=1000&q=85",
+        "imageAlt": "Décoration et environnement aquatique",
+        "subcategories": [{
+                "id": "RACINES",
+                "label": "Racines et bois",
+                "description": "Racines naturelles, bois flotté et pièces de décoration."
+            },
+            {
+                "id": "ROCHES",
+                "label": "Pierres et roches",
+                "description": "Pierres naturelles pour aquascaping et décoration."
+            },
+            {
+                "id": "SUBSTRATS",
+                "label": "Substrats et sols",
+                "description": "Sols techniques, sols nutritifs et substrats décoratifs."
+            },
+            {
+                "id": "SABLES",
+                "label": "Sables et graviers",
+                "description": "Sables fins, graviers et matériaux de fond."
+            },
+            {
+                "id": "DECORS_ARTIFICIELS",
+                "label": "Décors artificiels",
+                "description": "Ornements et décors fabriqués pour aquariums."
+            },
+            {
+                "id": "CACHETTES",
+                "label": "Grottes et cachettes",
+                "description": "Abris et refuges pour poissons et invertébrés."
+            },
+            {
+                "id": "FONDS_AQUARIUM",
+                "label": "Fonds d'aquarium",
+                "description": "Fonds décoratifs et arrière-plans."
+            }
+        ],
+        "filters": [{
+                "key": "material",
+                "label": "Matière",
+                "type": "dynamic",
+                "priority": 1
+            },
+            {
+                "key": "color",
+                "label": "Couleur",
+                "type": "dynamic",
+                "priority": 2
+            },
+            {
+                "key": "style",
+                "label": "Style",
+                "type": "select",
+                "options": ["Naturel", "Minimaliste", "Japonais", "Fantaisie"],
+                "priority": 3
+            },
+            {
+                "key": "size",
+                "label": "Dimensions",
+                "type": "text",
+                "priority": 4
+            }
+        ]
+    },
+
+    "ECLAIRAGE": {
+        "label": "Éclairage",
+        "description": "Découvrez des solutions lumineuses adaptées aux aquariums plantés, tropicaux et récifaux.",
+        "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1000&q=85",
+        "imageAlt": "Univers lumineux bleu",
+        "subcategories": [{
+                "id": "LED_AQUARIUM",
+                "label": "Éclairages LED",
+                "description": "Éclairages LED pour aquariums de différentes dimensions."
+            },
+            {
+                "id": "LED_PLANTES",
+                "label": "LED pour aquariums plantés",
+                "description": "Éclairages adaptés à la croissance des plantes aquatiques."
+            },
+            {
+                "id": "LED_RGB",
+                "label": "Éclairages RGB",
+                "description": "Éclairages multicolores et réglables."
+            },
+            {
+                "id": "LED_MARIN",
+                "label": "Éclairages récifaux",
+                "description": "Éclairages spécialisés pour les coraux et aquariums marins."
+            },
+            {
+                "id": "ECLAIRAGE_CLIP",
+                "label": "Éclairages à pince",
+                "description": "Solutions compactes pour nano-aquariums."
+            },
+            {
+                "id": "CONTROLEURS_LED",
+                "label": "Contrôleurs et accessoires",
+                "description": "Variateurs, minuteries et contrôleurs d'éclairage."
+            }
+        ],
+        "filters": [{
+                "key": "technology",
+                "label": "Technologie",
+                "type": "select",
+                "options": ["LED", "RGB", "WRGB"],
+                "priority": 1
+            },
+            {
+                "key": "power",
+                "label": "Puissance",
+                "type": "range",
+                "unit": "W",
+                "priority": 2
+            },
+            {
+                "key": "length",
+                "label": "Longueur",
+                "type": "range",
+                "unit": "cm",
+                "priority": 3
+            },
+            {
+                "key": "control",
+                "label": "Contrôle",
+                "type": "select",
+                "options": ["Manuel", "Télécommande", "Application mobile", "Automatique"],
+                "priority": 4
+            },
+            {
+                "key": "brand",
+                "label": "Marque",
+                "type": "dynamic",
+                "priority": 5
+            }
+        ]
+    },
+
+    "MATERIEL": {
+        "label": "Matériel et équipements",
+        "description": "Tout l'équipement technique nécessaire pour créer et maintenir un environnement aquatique équilibré.",
+        "image": "https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=1000&q=85",
+        "imageAlt": "Écosystème aquatique",
+        "subcategories": [{
+                "id": "FILTRES",
+                "label": "Filtres et filtration",
+                "description": "Filtres externes, internes, suspendus et systèmes de filtration."
+            },
+            {
+                "id": "MEDIAS_FILTRANTS",
+                "label": "Médias filtrants",
+                "description": "Supports biologiques, mousses et masses filtrantes."
+            },
+            {
+                "id": "CHAUFFAGES",
+                "label": "Chauffages et régulation thermique",
+                "description": "Thermoplongeurs, chauffages et contrôleurs de température."
+            },
+            {
+                "id": "POMPES",
+                "label": "Pompes à eau",
+                "description": "Pompes de circulation, de remontée et de brassage."
+            },
+            {
+                "id": "AERATION",
+                "label": "Aération",
+                "description": "Pompes à air, diffuseurs et accessoires d'aération."
+            },
+            {
+                "id": "SYSTEMES_CO2",
+                "label": "Systèmes CO₂",
+                "description": "Bouteilles, détendeurs, diffuseurs et équipements CO₂."
+            },
+            {
+                "id": "DISTRIBUTEURS",
+                "label": "Distributeurs automatiques",
+                "description": "Distributeurs de nourriture et systèmes de dosage."
+            },
+            {
+                "id": "OSMOSE",
+                "label": "Osmose inverse et purification",
+                "description": "Systèmes de purification et de traitement de l'eau."
+            },
+            {
+                "id": "UV",
+                "label": "Stérilisateurs UV",
+                "description": "Équipements UV pour le traitement de l'eau."
+            },
+            {
+                "id": "CONTROLEURS",
+                "label": "Contrôleurs et appareils connectés",
+                "description": "Systèmes de surveillance, capteurs et automatismes."
+            },
+            {
+                "id": "ACCESSOIRES_TECHNIQUES",
+                "label": "Accessoires techniques",
+                "description": "Tuyaux, raccords, vannes et pièces de rechange."
+            }
+        ],
+        "filters": [{
+                "key": "equipmentType",
+                "label": "Type d'équipement",
+                "type": "dynamic",
+                "priority": 1
+            },
+            {
+                "key": "brand",
+                "label": "Marque",
+                "type": "dynamic",
+                "priority": 2
+            },
+            {
+                "key": "power",
+                "label": "Puissance",
+                "type": "range",
+                "unit": "W",
+                "priority": 3
+            },
+            {
+                "key": "tankCapacity",
+                "label": "Volume d'aquarium compatible",
+                "type": "range",
+                "unit": "L",
+                "priority": 4
+            }
+        ]
+    },
+
+    "NOURRITURE": {
+        "label": "Nourriture",
+        "description": "Une alimentation adaptée aux besoins nutritionnels des poissons et invertébrés.",
+        "image": "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=1000&q=85",
+        "imageAlt": "Poissons tropicaux",
+        "subcategories": [{
+                "id": "FLOCONS",
+                "label": "Nourriture en flocons",
+                "description": "Alimentation quotidienne sous forme de flocons."
+            },
+            {
+                "id": "GRANULES",
+                "label": "Granulés",
+                "description": "Granulés flottants et coulants pour poissons."
+            },
+            {
+                "id": "PALETTES",
+                "label": "Pellets et sticks",
+                "description": "Aliments compacts adaptés aux différentes espèces."
+            },
+            {
+                "id": "NOURRITURE_GELEE",
+                "label": "Nourriture congelée",
+                "description": "Aliments congelés pour poissons et invertébrés."
+            },
+            {
+                "id": "NOURRITURE_VIVANTE",
+                "label": "Nourriture vivante",
+                "description": "Proies vivantes destinées à l'alimentation aquatique."
+            },
+            {
+                "id": "NOURRITURE_CREVETTES",
+                "label": "Nourriture pour crevettes",
+                "description": "Alimentation spécialisée pour crevettes d'aquarium."
+            },
+            {
+                "id": "NOURRITURE_ALGUES",
+                "label": "Pastilles et alimentation végétale",
+                "description": "Aliments à base de végétaux et d'algues."
+            },
+            {
+                "id": "NOURRITURE_ALEVINS",
+                "label": "Nourriture pour alevins",
+                "description": "Aliments adaptés aux jeunes poissons."
+            }
+        ],
+        "filters": [{
+                "key": "foodType",
+                "label": "Type d'alimentation",
+                "type": "dynamic",
+                "priority": 1
+            },
+            {
+                "key": "species",
+                "label": "Espèce concernée",
+                "type": "dynamic",
+                "priority": 2
+            },
+            {
+                "key": "foodForm",
+                "label": "Présentation",
+                "type": "select",
+                "options": ["Flocons", "Granulés", "Pellets", "Gelée", "Congelé", "Vivant"],
+                "priority": 3
+            },
+            {
+                "key": "weight",
+                "label": "Poids",
+                "type": "range",
+                "unit": "g",
+                "priority": 4
+            }
+        ]
+    },
+
+    "ENTRETIEN": {
+        "label": "Entretien et traitement",
+        "description": "Préservez la qualité de l'eau, la santé de vos poissons et l'équilibre de votre aquarium.",
+        "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1000&q=85",
+        "imageAlt": "Eau claire et environnement aquatique",
+        "subcategories": [{
+                "id": "CONDITIONNEURS",
+                "label": "Conditionneurs d'eau",
+                "description": "Produits destinés au traitement de l'eau du robinet."
+            },
+            {
+                "id": "BACTERIES",
+                "label": "Bactéries et activateurs biologiques",
+                "description": "Produits pour accompagner l'établissement de la filtration biologique."
+            },
+            {
+                "id": "TESTS_EAU",
+                "label": "Tests et analyses de l'eau",
+                "description": "Tests pH, GH, KH, ammoniac, nitrites, nitrates et autres paramètres."
+            },
+            {
+                "id": "ANTI_ALGUES",
+                "label": "Contrôle des algues",
+                "description": "Solutions de prévention et de gestion des algues."
+            },
+            {
+                "id": "NETTOYAGE",
+                "label": "Nettoyage des aquariums",
+                "description": "Racleurs, aimants, éponges et outils de nettoyage."
+            },
+            {
+                "id": "SIPHONS",
+                "label": "Siphons et aspirateurs de fond",
+                "description": "Équipements pour nettoyer les substrats et renouveler l'eau."
+            },
+            {
+                "id": "FERTILISANTS",
+                "label": "Engrais et fertilisation",
+                "description": "Fertilisants liquides, macros, micros et compléments pour plantes."
+            },
+            {
+                "id": "TRAITEMENTS",
+                "label": "Traitements spécifiques",
+                "description": "Produits spécialisés pour les besoins sanitaires et biologiques des aquariums."
+            },
+            {
+                "id": "ENTRETIEN_FILTRES",
+                "label": "Entretien des filtres",
+                "description": "Produits et accessoires pour entretenir les systèmes de filtration."
+            }
+        ],
+        "filters": [{
+                "key": "maintenanceType",
+                "label": "Type de produit",
+                "type": "dynamic",
+                "priority": 1
+            },
+            {
+                "key": "waterParameter",
+                "label": "Paramètre concerné",
+                "type": "dynamic",
+                "priority": 2
+            },
+            {
+                "key": "volume",
+                "label": "Volume traité",
+                "type": "range",
+                "unit": "L",
+                "priority": 3
+            },
+            {
+                "key": "brand",
+                "label": "Marque",
+                "type": "dynamic",
+                "priority": 4
+            }
+        ]
+    },
+
+    "POISSONS_INVERTEBRES": {
+        "label": "Poissons et invertébrés",
+        "description": "Découvrez une sélection d'espèces aquatiques, de poissons d'ornement et d'invertébrés.",
+        "image": "https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=1000&q=85",
+        "imageAlt": "Poissons tropicaux dans un aquarium",
+        "subcategories": [{
+                "id": "POISSONS_EAU_DOUCE",
+                "label": "Poissons d'eau douce",
+                "description": "Poissons tropicaux et espèces d'eau douce."
+            },
+            {
+                "id": "POISSONS_EAU_FROIDE",
+                "label": "Poissons d'eau froide",
+                "description": "Espèces adaptées aux aquariums d'eau froide."
+            },
+            {
+                "id": "POISSONS_MARINS",
+                "label": "Poissons marins",
+                "description": "Espèces destinées aux aquariums marins."
+            },
+            {
+                "id": "CREVETTES",
+                "label": "Crevettes d'aquarium",
+                "description": "Crevettes ornementales, notamment les variétés d'eau douce."
+            },
+            {
+                "id": "ESCARGOTS",
+                "label": "Escargots aquatiques",
+                "description": "Escargots d'ornement et espèces utiles aux aquariums."
+            },
+            {
+                "id": "ECREVISSES",
+                "label": "Écrevisses et crustacés",
+                "description": "Crustacés adaptés aux installations aquatiques compatibles."
+            },
+            {
+                "id": "CORAIL",
+                "label": "Coraux et organismes récifaux",
+                "description": "Organismes destinés aux aquariums récifaux, selon les autorisations applicables."
+            }
+        ],
+        "filters": [{
+                "key": "waterType",
+                "label": "Milieu",
+                "type": "select",
+                "options": ["Eau douce", "Eau froide", "Eau de mer"],
+                "priority": 1
+            },
+            {
+                "key": "scientificName",
+                "label": "Nom scientifique",
+                "type": "text",
+                "priority": 2
+            },
+            {
+                "key": "adultSize",
+                "label": "Taille adulte",
+                "type": "range",
+                "unit": "cm",
+                "priority": 3
+            },
+            {
+                "key": "difficulty",
+                "label": "Niveau de maintenance",
+                "type": "select",
+                "options": ["Débutant", "Intermédiaire", "Avancé"],
+                "priority": 4
+            },
+            {
+                "key": "origin",
+                "label": "Provenance",
+                "type": "select",
+                "options": ["Élevage", "Sauvage", "Non renseignée"],
+                "priority": 5
+            },
+            {
+                "key": "careRequirements",
+                "label": "Besoins de maintenance",
+                "type": "dynamic",
+                "priority": 6
+            }
+        ]
+    },
+
+    "BASSIN": {
+        "label": "Bassins et jardins aquatiques",
+        "description": "Aménagez et entretenez vos bassins extérieurs avec des équipements et accessoires adaptés.",
+        "image": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1000&q=85",
+        "imageAlt": "Eau et paysage naturel",
+        "subcategories": [{
+                "id": "BASSINS",
+                "label": "Bassins et structures",
+                "description": "Bassins préformés, bâches et structures d'aménagement."
+            },
+            {
+                "id": "POMPES_BASSIN",
+                "label": "Pompes pour bassin",
+                "description": "Pompes de circulation, de remontée et de fontaines."
+            },
+            {
+                "id": "FILTRES_BASSIN",
+                "label": "Filtration pour bassin",
+                "description": "Filtres gravitaires, pression et systèmes biologiques."
+            },
+            {
+                "id": "UV_BASSIN",
+                "label": "Clarificateurs UV",
+                "description": "Systèmes UV pour les bassins extérieurs."
+            },
+            {
+                "id": "AERATION_BASSIN",
+                "label": "Aération et oxygénation",
+                "description": "Pompes à air et diffuseurs pour bassin."
+            },
+            {
+                "id": "NOURRITURE_KOI",
+                "label": "Nourriture pour carpes koi",
+                "description": "Aliments saisonniers et spécialisés pour carpes koi."
+            },
+            {
+                "id": "PLANTES_BASSIN",
+                "label": "Plantes de bassin",
+                "description": "Plantes aquatiques, oxygénantes et de berge."
+            },
+            {
+                "id": "ENTRETIEN_BASSIN",
+                "label": "Entretien des bassins",
+                "description": "Produits et équipements pour l'entretien des bassins."
+            },
+            {
+                "id": "ACCESSOIRES_BASSIN",
+                "label": "Accessoires et décoration",
+                "description": "Éléments décoratifs, éclairages et accessoires de bassin."
+            }
+        ],
+        "filters": [{
+                "key": "equipmentType",
+                "label": "Type de produit",
+                "type": "dynamic",
+                "priority": 1
+            },
+            {
+                "key": "flowRate",
+                "label": "Débit",
+                "type": "range",
+                "unit": "L/h",
+                "priority": 2
+            },
+            {
+                "key": "tankCapacity",
+                "label": "Volume de bassin compatible",
+                "type": "range",
+                "unit": "L",
+                "priority": 3
+            },
+            {
+                "key": "brand",
+                "label": "Marque",
+                "type": "dynamic",
+                "priority": 4
+            }
+        ]
+    },
+
+    "PROMOS": {
+        "label": "Promotions",
+        "description": "Retrouvez les offres spéciales, réductions et bonnes affaires de Maison des Aquariums.",
+        "image": "https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=1000&q=85",
+        "imageAlt": "Univers aquatique promotionnel",
+        "virtual": true,
+        "source": "ALL_PRODUCTS",
+        "rule": {
+            "field": "oldPrice",
+            "operator": "GREATER_THAN",
+            "compareWith": "price"
+        },
+        "subcategories": [{
+                "id": "PROMOS_AQUARIUM",
+                "label": "Offres sur les aquariums",
+                "sourceCategory": "AQUARIUM"
+            },
+            {
+                "id": "PROMOS_EQUIPEMENTS",
+                "label": "Offres sur les équipements",
+                "sourceCategories": ["MATERIEL", "ECLAIRAGE"]
+            },
+            {
+                "id": "PROMOS_PLANTES",
+                "label": "Offres sur les plantes",
+                "sourceCategory": "PLANTE"
+            },
+            {
+                "id": "PROMOS_ACCESSOIRES",
+                "label": "Offres sur les accessoires",
+                "sourceCategories": ["DECORATION", "ENTRETIEN"]
+            },
+            {
+                "id": "PROMOS_AUTRES",
+                "label": "Autres offres",
+                "source": "ALL_PRODUCTS"
+            }
+        ],
+        "filters": [{
+                "key": "category",
+                "label": "Catégorie",
+                "type": "dynamic",
+                "priority": 1
+            },
+            {
+                "key": "discount",
+                "label": "Réduction",
+                "type": "range",
+                "unit": "%",
+                "priority": 2
+            }
+        ]
+    }
+}

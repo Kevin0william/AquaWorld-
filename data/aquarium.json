@@ -1,0 +1,174 @@
+[{
+        "id": "aquaworld-cube-premium",
+        "name": "AquaWorld Cube Premium",
+        "brand": "AquaWorld",
+        "description": "Découvrez l'AquaWorld Cube Premium, un aquarium cubique au design contemporain conçu pour sublimer votre intérieur. Sa cuve en verre transparent, sa finition noire élégante et son compartiment de filtration arrière intégré offrent une présentation épurée et harmonieuse. Son éclairage LED suspendu met en valeur votre paysage aquatique et vous permet de créer un univers personnalisé. Idéal pour les amateurs d'aquariophilie et d'aquascaping à la recherche d'un aquarium esthétique et compact.",
+        "price": 189.99,
+        "currency": "EUR",
+        "images": [
+            "images/aquarium/1-1.png",
+            "images/aquarium/1-2.png",
+            "images/aquarium/1-3.png"
+        ],
+        "category": "AQUARIUM",
+        "subcategory": "AQUARIUM_DESIGN",
+        "attributes": {
+            "volume": "64 litres (indicatif)",
+            "dimensions": "40 × 40 × 40 cm (à confirmer)",
+            "forme": "Cube",
+            "type": "Eau douce ou eau de mer (compatibilité à confirmer)",
+            "materiau": "Verre transparent",
+            "finition": "Noire",
+            "filtration": "Compartiment arrière intégré",
+            "eclairage": "LED avec bras suspendu",
+            "module_superieur": "Accessoire cylindrique, fonction à confirmer",
+            "style": "Contemporain et minimaliste",
+            "usage": "Aquascaping et aquarium décoratif",
+            "entretien": "Nettoyage régulier et entretien de la filtration"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "rare": true,
+            "position": 1
+        }
+    },
+    {
+        "id": "aquaworld-aquarium-40l-filtration-integree",
+        "name": "AquaWorld Cube 40L – Filtration Intégrée",
+        "brand": "AquaWorld",
+        "description": "Offrez une nouvelle dimension à votre décoration intérieure avec cet aquarium de 40 litres au design sobre et contemporain. Conçu pour les passionnés qui apprécient autant l'esthétique que la fonctionnalité, il associe une cuve transparente à un compartiment de filtration intégré, discrètement installé sur le côté. Cette conception intelligente permet de préserver un espace aquatique visuellement épuré, sans encombrer votre installation avec un filtre extérieur. Ses lignes élégantes et sa finition noire apportent une touche de caractère à votre intérieur, tout en mettant en valeur vos poissons, vos plantes et vos compositions aquatiques. Compact et harmonieux, cet aquarium constitue une belle base pour créer un univers aquatique personnalisé, apaisant et raffiné. Faites de votre passion un véritable élément de décoration avec AquaWorld.",
+        "price": 150,
+        "currency": "EUR",
+        "images": [
+            "images/aquarium/2-1.png",
+            "images/aquarium/2-2.png"
+        ],
+        "category": "AQUARIUM",
+        "subcategory": "AQUARIUM_DESIGN",
+        "attributes": {
+            "volume": "40 litres",
+            "type": "Aquarium d'eau douce",
+            "forme": "Rectangulaire",
+            "materiau": "Verre transparent",
+            "finition": "Noire",
+            "filtration": "Système de filtration intégré avec compartiment latéral",
+            "installation": "Filtration intégrée sans encombrement extérieur",
+            "design": "Moderne, élégant et minimaliste",
+            "utilisation": "Aquariophilie et aquascaping",
+            "entretien": "Nettoyage régulier de la cuve et entretien du système de filtration",
+            "contenu": "Cuve avec compartiment de filtration intégré"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": true,
+            "rare": false,
+            "position": 2
+        }
+    },
+    {
+        "id": "aquaworld-aquarium-design-60l-meuble",
+        "name": "Aquarium Design 60L avec Meuble et Filtration Intégrée",
+        "brand": "AquaWorld",
+        "description": "Donnez une nouvelle dimension à votre intérieur avec cet ensemble aquarium design de 60 litres, pensé pour ceux qui recherchent bien plus qu'un simple aquarium. Son alliance entre une cuve en verre transparent, une finition noire élégante et un meuble de rangement assorti crée un ensemble harmonieux qui attire naturellement le regard. Grâce à son système de filtration intégré à l'arrière, les équipements techniques restent discrètement dissimulés pour préserver la beauté de votre paysage aquatique. Son meuble dédié offre un espace de rangement pratique pour organiser vos accessoires et conserver un environnement propre et ordonné. Imaginez un univers aquatique vivant, soigneusement aménagé, qui transforme votre pièce en un espace de détente et de contemplation. Dans un salon, un bureau ou un espace professionnel, cet ensemble apporte une véritable signature décorative. Élégant, fonctionnel et visuellement équilibré, il réunit dans une seule installation tout ce qu'il faut pour donner vie à votre passion pour l'aquariophilie. Avec AquaWorld, faites de votre aquarium une pièce maîtresse de votre décoration.",
+        "price": 200,
+        "currency": "EUR",
+        "images": [
+            "images/aquarium/3-1.png",
+            "images/aquarium/3-2.png"
+        ],
+        "category": "AQUARIUM",
+        "subcategory": "AQUARIUM_DESIGN",
+        "attributes": {
+            "volume": "60 litres",
+            "forme": "Rectangulaire",
+            "materiau": "Verre transparent",
+            "couleur": "Noir",
+            "design": "Contemporain et élégant",
+            "filtration": "Système de filtration arrière intégré",
+            "meuble": "Meuble de rangement assorti avec porte",
+            "rangement": "Compartiment intérieur pour accessoires d'aquariophilie",
+            "installation": "Ensemble aquarium et meuble",
+            "utilisation": "Aquariophilie et décoration intérieure",
+            "style": "Aquarium design avec équipement dissimulé",
+            "entretien": "Nettoyage régulier de la cuve et entretien du système de filtration",
+            "contenu": "Cuve de 60 litres, meuble de rangement et système de filtration intégré"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": true,
+            "rare": false,
+            "position": 3
+        }
+    }, {
+        "id": "aquaworld-aquarium-design-premium-400l-meuble-beige",
+        "name": "AquaWorld Aquarium Design Premium 300–400L avec Meuble Beige",
+        "brand": "AquaWorld",
+        "description": "Sublimez votre intérieur avec l'AquaWorld Aquarium Design Premium, un ensemble aquatique élégant conçu pour allier volume, esthétisme et fonctionnalité. Sa grande cuve en verre transparent offre une vue panoramique sur votre univers aquatique, permettant de réaliser des compositions paysagères spectaculaires et d'accueillir un environnement aquatique riche et harmonieux. Son éclairage supérieur intégré met délicatement en valeur les couleurs des poissons, les plantes et les décors. L'ensemble repose sur un meuble assorti à deux portes, dont la finition beige apporte une touche de douceur et de sophistication à votre décoration. Pratique et esthétique, son espace intérieur permet de ranger discrètement vos accessoires et équipements d'aquariophilie. Avec ses proportions généreuses et son design contemporain, cet aquarium devient une véritable pièce maîtresse dans un salon, un espace professionnel ou un intérieur moderne. AquaWorld vous invite à créer un univers aquatique d'exception, où élégance et passion se rencontrent.",
+        "price": 1299.99,
+        "currency": "EUR",
+        "images": [
+            "images/aquarium/4-1.png"
+        ],
+        "category": "AQUARIUM",
+        "subcategory": "AQUARIUM_DESIGN",
+        "attributes": {
+            "volume": "300 à 400 litres (estimatif, à confirmer)",
+            "dimensions": "À confirmer",
+            "forme": "Rectangulaire (à confirmer)",
+            "materiau": "Verre transparent",
+            "finition": "Beige",
+            "meuble": "Meuble assorti avec deux portes",
+            "rangement": "Compartiment intérieur de rangement",
+            "eclairage": "Éclairage supérieur intégré",
+            "design": "Contemporain, élégant et raffiné",
+            "installation": "Ensemble aquarium avec meuble de support",
+            "utilisation": "Aquariophilie et décoration intérieure",
+            "style": "Aquarium grand volume avec meuble design",
+            "entretien": "Nettoyage régulier de la cuve et entretien des équipements",
+            "contenu": "Cuve en verre, éclairage supérieur intégré et meuble beige à deux portes"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": true,
+            "rare": true,
+            "position": 4
+        }
+    }, {
+        "id": "aquaworld-aquarium-panoramique-premium-400l-meuble-gris",
+        "name": "AquaWorld Aquarium Panoramique Premium 400L avec Meuble Gris Métallisé",
+        "brand": "AquaWorld",
+        "description": "Découvrez l’AquaWorld Aquarium Panoramique Premium 400L, une pièce d’exception qui associe élégance contemporaine, qualité esthétique et fonctionnalité. Sa large façade vitrée offre une vue panoramique remarquable sur l’environnement aquatique, tandis que sa finition gris métallisé et ses lignes épurées apportent une touche moderne et raffinée à votre intérieur. Son meuble intégré assure une parfaite harmonie visuelle et propose un espace de rangement pratique pour vos accessoires et équipements. Idéal pour un salon, un bureau ou un espace professionnel, cet aquarium haut de gamme transforme votre décoration en un véritable univers aquatique. Une alliance parfaite entre design, confort et élégance.",
+        "price": 1499.99,
+        "currency": "EUR",
+        "images": [
+            "images/aquarium/5-1.png"
+        ],
+        "category": "AQUARIUM",
+        "subcategory": "AQUARIUM_DESIGN",
+        "attributes": {
+            "volume": "400 L",
+            "type": "Aquarium panoramique",
+            "gamme": "Haut de gamme",
+            "forme": "Panoramique",
+            "façade": "Large façade vitrée",
+            "materiau": "Verre transparent",
+            "finition": "Gris métallisé",
+            "meuble": "Meuble intégré",
+            "rangement": "Espace de rangement pratique",
+            "style": "Contemporain et élégant",
+            "utilisation": [
+                "Salon",
+                "Bureau",
+                "Espace professionnel"
+            ],
+            "dimensions": "À confirmer",
+            "equipements": "À confirmer"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": true,
+            "rare": true,
+            "position": 5
+        }
+    }
+]
