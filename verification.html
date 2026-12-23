@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#082f3b">
+  <title>Vérification de sécurité | AquaWorld</title>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <style>
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 15% 15%,#155b6b 0,#082f3b 42%,#041b25 100%);font-family:Inter,Arial,sans-serif;color:#f4fbfc}.card{width:min(100%,490px);padding:42px 34px;border:1px solid rgba(255,255,255,.14);border-radius:28px;background:rgba(255,255,255,.08);box-shadow:0 28px 80px #00151c80;text-align:center;backdrop-filter:blur(16px)}.mark{width:62px;height:62px;margin:0 auto 18px;border-radius:20px;display:grid;place-items:center;background:#b7f1e8;color:#073844;font-size:30px}.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#9bd8d8;font-weight:700}h1{font-family:Georgia,serif;font-weight:500;font-size:36px;margin:12px 0}p{color:#c4dadd;line-height:1.65;font-size:14px}.security{margin:28px auto 18px;padding:18px 14px;border-radius:16px;background:rgba(0,0,0,.18);display:flex;justify-content:center;min-height:75px}.status{min-height:24px;font-size:13px;color:#b8e7e1}.foot{margin-top:24px;font-size:11px;color:#8eafb5}.foot span{color:#c9e9e6}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="mark" aria-hidden="true">≈</div>
+    <div class="eyebrow">AquaWorld · Espace sécurisé</div>
+    <h1>Un instant avant de plonger.</h1>
+    <p>Pour protéger votre navigation et notre boutique, veuillez effectuer cette vérification de sécurité avant d'accéder à AquaWorld.</p>
+    <div class="security">
+      <div class="cf-turnstile" data-sitekey="0x4AAAAAAG9OxN_mwo-LlSQl" data-theme="light" data-appearance="always" data-callback="onTurnstileSuccess" data-expired-callback="onTurnstileExpired" data-error-callback="onTurnstileError"></div>
+    </div>
+    <div class="status" id="status" role="status" aria-live="polite">Chargement de la vérification…</div>
+    <div class="foot">Connexion protégée par <span>Cloudflare Turnstile</span><br>Une vérification réussie reste valable pendant 24 heures sur ce navigateur.</div>
+  </main>
+  <script>
+    const statusNode = document.getElementById('status');
+    const params = new URLSearchParams(location.search);
+    let nextPath = params.get('next') || '/';
+    if (!nextPath.startsWith('/') || nextPath.startsWith('//') || nextPath.includes('\\')) nextPath = '/';
+
+    async function onTurnstileSuccess(token) {
+      statusNode.textContent = 'Vérification en cours…';
+      try {
+        const response = await fetch('/api/verify-turnstile', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ token })
+        });
+        const result = await response.json();
+        if (!response.ok || !result.success) throw new Error(result.message || 'Vérification impossible.');
+        statusNode.textContent = 'Accès autorisé. Bienvenue sur AquaWorld !';
+        location.replace(nextPath);
+      } catch (error) {
+        statusNode.textContent = error.message || 'Une erreur est survenue. Veuillez réessayer.';
+        if (window.turnstile) window.turnstile.reset();
+      }
+    }
+    function onTurnstileExpired() { statusNode.textContent = 'La vérification a expiré. Veuillez recommencer.'; }
+    function onTurnstileError() { statusNode.textContent = 'Le contrôle de sécurité n’a pas pu se charger. Actualisez la page.'; }
+    window.onTurnstileSuccess = onTurnstileSuccess;
+    window.onTurnstileExpired = onTurnstileExpired;
+    window.onTurnstileError = onTurnstileError;
+  </script>
+</body>
+</html>
