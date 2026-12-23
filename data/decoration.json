@@ -1,0 +1,372 @@
+[{
+        "id": "aquarium-rocky-mountain-waterfall-led",
+        "name": "Décoration montagne rocheuse avec cascade et éclairage LED",
+        "brand": "Générique",
+        "description": "Transformez votre aquarium en un paysage aquatique miniature grâce à cette décoration en forme de montagne rocheuse avec cascade intégrée. Sa structure à plusieurs niveaux crée un relief naturel, tandis que la circulation de l'eau produit un effet de chute continu. Les plantes artificielles et l'éclairage LED, selon la version, apportent une ambiance immersive et élégante.",
+        "price": 89.9,
+        "currency": "EUR",
+        "images": [
+            "images/decoration/1-1.png",
+            "images/decoration/1-2.png"
+        ],
+        "category": "DECORATION",
+        "subcategory": "CASCADES",
+        "attributes": {
+            "type": "Décoration rocheuse avec cascade",
+            "structure": "Rocheuse à plusieurs niveaux",
+            "circulation_eau": "Système intégré selon le modèle",
+            "vegetation": "Plantes artificielles intégrées",
+            "eclairage": "LED selon la version",
+            "utilisation": "Décoration d'aquarium"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": true,
+            "rare": false,
+            "position": 1
+        }
+    },
+    {
+        "id": "buddha-rock-waterfall-indoor-fountain",
+        "name": "Fontaine décorative Bouddha avec cascade",
+        "brand": "Générique",
+        "description": "Apportez une atmosphère zen à votre intérieur avec cette fontaine décorative représentant un Bouddha en méditation. Son décor imitation roche et sa cascade à plusieurs niveaux créent un écoulement d'eau apaisant. Le bassin intégré récupère l'eau pour une circulation en circuit fermé. Cette pièce est destinée à la décoration intérieure et ne doit être placée dans un aquarium que si le fabricant confirme explicitement sa compatibilité aquatique.",
+        "price": 80.0,
+        "currency": "EUR",
+        "images": [
+            "images/decoration/2-1.png"
+        ],
+        "category": "DECORATION",
+        "subcategory": "FONTaines_DECORATIVES",
+        "attributes": {
+            "type": "Fontaine décorative d'intérieur",
+            "motif": "Bouddha en position de méditation",
+            "structure": "Imitation roche naturelle avec cascade",
+            "bassin": "Bassin de récupération intégré",
+            "circulation_eau": "Circuit fermé, pompe à confirmer selon la version",
+            "utilisation": "Décoration intérieure; compatibilité aquarium non confirmée"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 14
+        }
+    },
+    {
+        "id": "aquarium-rock-waterfall-artificial-plants",
+        "name": "Cascade rocheuse décorative avec plantes artificielles",
+        "brand": "Générique",
+        "description": "Créez un paysage naturel dans votre aquarium avec cette décoration rocheuse à cascade intégrée. Inspirée des reliefs montagneux, elle associe des formations rocheuses, une végétation artificielle et un écoulement d'eau à plusieurs niveaux. Son design vertical apporte du relief et de la profondeur au décor aquatique.",
+        "price": 60.89,
+        "currency": "EUR",
+        "images": [
+            "images/decoration/3-1.png"
+        ],
+        "category": "DECORATION",
+        "subcategory": "CASCADES",
+        "attributes": {
+            "type": "Décoration rocheuse avec cascade",
+            "finition": "Aspect roche naturelle",
+            "cascade": "Plusieurs niveaux",
+            "vegetation": "Plantes artificielles",
+            "circulation_eau": "Système selon le modèle",
+            "utilisation": "Décoration d'aquarium"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 3
+        }
+    },
+    {
+        "id": "aquarium-sand-fall-river-decoration",
+        "name": "Cascade artificielle effet rivière et sable en mouvement",
+        "brand": "Générique",
+        "description": "Créez un décor spectaculaire avec cette cascade artificielle inspirée des chutes d'eau naturelles. Sa structure rocheuse à plusieurs niveaux reproduit un relief de rivière et son système de circulation de sable crée une illusion de chute en mouvement. Elle apporte profondeur et dynamisme à un décor d'aquascaping. Vérifiez les éléments nécessaires au fonctionnement et la compatibilité avec votre aquarium avant installation.",
+        "price": 59.9,
+        "currency": "EUR",
+        "images": [
+            "images/decoration/4-1.png",
+            "images/decoration/4-2.png"
+        ],
+        "category": "DECORATION",
+        "subcategory": "CASCADES",
+        "attributes": {
+            "type": "Décoration effet cascade et rivière",
+            "structure": "Rocheuse à plusieurs niveaux",
+            "effet_visuel": "Sable en mouvement",
+            "systeme": "Circulation de sable selon le modèle",
+            "utilisation": "Décor d'aquarium et aquascaping"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 4
+        }
+    },
+    {
+        "id": "kruger-meier-rock-waterfall",
+        "name": "Cascade rocheuse Krüger Meier pour aquarium",
+        "brand": "Krüger Meier",
+        "description": "Sublimez votre aquarium avec cette cascade rocheuse Krüger Meier. Sa structure en relief, sa végétation artificielle et son système de circulation d'eau avec pompe, selon la version, créent un écoulement vertical inspiré des paysages montagneux. Elle apporte profondeur et mouvement à votre décor aquatique.",
+        "price": 89.9,
+        "currency": "EUR",
+        "images": [
+            "images/decoration/5-1.png",
+            "images/decoration/5-2.png"
+        ],
+        "category": "DECORATION",
+        "subcategory": "CASCADES",
+        "attributes": {
+            "type": "Cascade décorative pour aquarium",
+            "marque": "Krüger Meier",
+            "structure": "Rocheuse avec finition détaillée",
+            "circulation_eau": "Pompe de circulation selon le modèle",
+            "vegetation": "Plantes artificielles intégrées",
+            "utilisation": "Aquariums décoratifs et aquascaping"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 5
+        }
+    },
+    {
+        "id": "aquarium-pirate-shipwreck-resin",
+        "name": "Épave de bateau pirate en résine pour aquarium",
+        "brand": "Générique",
+        "description": "Apportez une touche d'aventure à votre aquarium avec cette épave de bateau pirate finement détaillée. Réalisée en résine destinée à l'usage aquatique, elle crée un décor immersif et offre aux poissons des espaces de refuge et d'exploration. Rincez soigneusement la décoration avant sa mise en place et vérifiez qu'elle est bien conçue pour l'immersion.",
+        "price": 24.9,
+        "currency": "EUR",
+        "images": [
+            "images/decoration/6-1.png"
+        ],
+        "category": "DECORATION",
+        "subcategory": "DECORS_RESINE",
+        "attributes": {
+            "type": "Décoration en forme d'épave",
+            "materiau": "Résine adaptée à l'aquariophilie",
+            "style": "Bateau pirate",
+            "fonction": "Décoration et espaces de refuge",
+            "utilisation": "Aquarium d'eau douce si indiqué par le fabricant"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": true,
+            "rare": false,
+            "position": 6
+        }
+    },
+    {
+        "id": "aquarium-medieval-castle-resin",
+        "name": "Château fort médiéval en résine pour aquarium",
+        "brand": "Générique",
+        "description": "Donnez un caractère original à votre aquarium avec ce château fort en résine décorative. Ses tours, fenêtres et passages centraux composent un décor d'inspiration médiévale et créent des zones de passage et de refuge pour les poissons. Sa finition effet pierre vieillie apporte une touche réaliste au paysage aquatique.",
+        "price": 29.9,
+        "currency": "EUR",
+        "images": [
+            "images/decoration/7-1.png"
+        ],
+        "category": "DECORATION",
+        "subcategory": "DECORS_RESINE",
+        "attributes": {
+            "type": "Décoration de château",
+            "materiau": "Résine décorative adaptée à l'aquarium",
+            "style": "Château médiéval effet pierre",
+            "fonction": "Décoration et cachettes pour poissons",
+            "utilisation": "Aquarium d'eau douce si indiqué par le fabricant"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": true,
+            "position": 7
+        }
+    },
+    {
+        "id": "aquarium-artificial-grass-carpet",
+        "name": "Tapis de gazon artificiel pour aquarium",
+        "brand": "Générique",
+        "description": "Apportez une touche de verdure à votre aquarium avec ce tapis de plantes artificielles. Sa végétation dense crée un effet de pelouse aquatique et peut offrir des zones de refuge aux petits poissons. Facile à installer et à entretenir, il permet de composer un décor végétal sans fertilisation ni éclairage spécifique.",
+        "price": 19.99,
+        "currency": "EUR",
+        "images": [
+            "images/decoration/8-1.png"
+        ],
+        "category": "DECORATION",
+        "subcategory": "PLANTES_ARTIFICIELLES",
+        "attributes": {
+            "type": "Tapis de gazon artificiel",
+            "matiere": "Matière synthétique",
+            "aspect": "Végétation dense effet pelouse",
+            "fonction": "Décoration et zones de refuge",
+            "entretien": "Nettoyage facile, sans fertilisation"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 8
+        }
+    },
+    {
+        "id": "aquarium-volcano-air-bubble-decoration",
+        "name": "Volcan décoratif avec diffuseur de bulles pour aquarium",
+        "brand": "Générique",
+        "description": "Animez votre aquarium avec ce volcan décoratif équipé d'un système de diffusion de bulles. Relié à une pompe à air compatible, il produit un flux de bulles qui dynamise le décor et contribue au mouvement de l'eau. Son design original crée un point focal dans l'aquarium. Pompe à air et tuyau à vérifier selon le contenu du produit.",
+        "price": 19.9,
+        "currency": "EUR",
+        "images": [
+            "images/decoration/9-1.png"
+        ],
+        "category": "DECORATION",
+        "subcategory": "DECORS_BULLEURS",
+        "attributes": {
+            "type": "Décoration volcan avec diffuseur",
+            "fonctionnement": "Raccordement à une pompe à air",
+            "effet": "Diffusion de bulles",
+            "pompe": "À vérifier si incluse",
+            "utilisation": "Décoration et animation de l'aquarium"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 9
+        }
+    },
+    {
+        "id": "aquarium-vertical-natural-rocks-set",
+        "name": "Ensemble de roches décoratives verticales pour aquarium",
+        "brand": "Générique",
+        "description": "Composez un paysage aquatique naturel avec cet ensemble de roches décoratives aux formes verticales et irrégulières. Leur relief permet de créer des compositions originales pour l'aquascaping, de structurer l'espace et de former des zones de refuge. Certaines plantes peuvent également être fixées dans les anfractuosités adaptées.",
+        "price": 34.9,
+        "currency": "EUR",
+        "images": [
+            "images/decoration/10-1.png"
+        ],
+        "category": "DECORATION",
+        "subcategory": "ROCHES_NATURELLES",
+        "attributes": {
+            "type": "Ensemble de roches décoratives",
+            "forme": "Verticale et irrégulière",
+            "aspect": "Naturel",
+            "fonction": "Relief, composition aquascaping et refuges",
+            "preparation": "Rincer et vérifier la compatibilité avec l'eau avant usage"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 10
+        }
+    },
+    {
+        "id": "aquarium-lava-rocks-1kg",
+        "name": "Pierres de lave naturelles pour aquarium – Lot de 1 kg",
+        "brand": "Générique",
+        "description": "Apportez une texture naturelle à votre aquarium avec ces pierres de lave poreuses aux nuances rouge-brun. Leurs formes irrégulières permettent de créer des reliefs, des compositions paysagères et des cachettes pour les poissons. Leur surface poreuse peut également servir de support à la colonisation bactérienne. Rincez-les et vérifiez leur compatibilité avec les paramètres de votre eau avant utilisation.",
+        "price": 14.9,
+        "currency": "EUR",
+        "images": [
+            "images/decoration/11-1.png"
+        ],
+        "category": "DECORATION",
+        "subcategory": "ROCHES_NATURELLES",
+        "attributes": {
+            "type": "Pierres de lave naturelles",
+            "couleur": "Nuances rouge-brun",
+            "texture": "Poreuse et irrégulière",
+            "conditionnement": "Lot de 1 kg",
+            "fonction": "Décoration, relief et support bactérien potentiel"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 11
+        }
+    },
+    {
+        "id": "aquarium-ceramic-shrimp-hiding-tubes-6",
+        "name": "Tubes en céramique pour crevettes et petits poissons – Lot de 6",
+        "brand": "Générique",
+        "description": "Créez des abris pratiques pour vos crevettes et petits poissons avec ces tubes en céramique conçus pour l'aquariophilie. Leur format modulable permet de composer plusieurs cachettes et de structurer le décor. Ils conviennent particulièrement aux bacs à crevettes et aux aquariums communautaires accueillant de petites espèces.",
+        "price": 12.9,
+        "currency": "EUR",
+        "images": [
+            "images/decoration/12-1.png"
+        ],
+        "category": "DECORATION",
+        "subcategory": "CACHETTES",
+        "attributes": {
+            "type": "Tubes de refuge",
+            "materiau": "Céramique",
+            "conditionnement": "Lot de 6 tubes",
+            "fonction": "Cachettes et refuges",
+            "utilisation": "Aquariums communautaires et bacs à crevettes"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 12
+        }
+    },
+    {
+        "id": "aquarium-black-technical-plant-substrate-3l",
+        "name": "Substrat technique noir pour aquarium planté – Sac de 3 L",
+        "brand": "Générique",
+        "description": "Favorisez l'installation de vos plantes aquatiques avec ce substrat technique noir. Sa granulométrie facilite l'enracinement et contribue à une bonne circulation de l'eau dans le sol. Sa teinte sombre met en valeur les couleurs des poissons et les compositions végétales. Les caractéristiques de fertilisation et l'effet éventuel sur le pH sont à vérifier sur l'emballage du fabricant.",
+        "price": 19.9,
+        "currency": "EUR",
+        "images": [
+            "images/decoration/13-1.png"
+        ],
+        "category": "DECORATION",
+        "subcategory": "SUBSTRATS",
+        "attributes": {
+            "type": "Substrat technique pour aquarium",
+            "couleur": "Noir",
+            "conditionnement": "Sac de 3 L",
+            "utilisation": "Aquariums plantés et aquascaping",
+            "caracteristiques": "Granulométrie favorable à l'enracinement; propriétés chimiques à confirmer selon le fabricant"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 13
+        }
+    }, {
+        "id": "aquarium-multicolor-coral-reef-decoration",
+        "name": "Récif corallien multicolore décoratif pour aquarium",
+        "brand": "Générique",
+        "description": "Transformez votre aquarium en un magnifique paysage marin grâce à ce récif corallien multicolore. Ses nombreuses formations coralliennes aux couleurs éclatantes apportent profondeur, relief et réalisme à votre décor aquatique. Idéal pour créer un environnement marin attrayant, il offre également des espaces de refuge et d'exploration aux poissons. Une décoration idéale pour donner du caractère à votre univers aquatique.",
+        "price": 39.9,
+        "currency": "EUR",
+        "images": [
+            "images/decoration/14-1.png"
+        ],
+        "category": "DECORATION",
+        "subcategory": "CORAILS_ARTIFICIELS",
+        "attributes": {
+            "type": "Décoration corallienne artificielle",
+            "couleurs": "Multicolores",
+            "style": "Récif corallien marin",
+            "fonction": "Décoration et espaces de refuge pour poissons",
+            "utilisation": "Aquariums marins et décoratifs",
+            "entretien": "Nettoyage régulier à l'eau claire"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": true,
+            "rare": true,
+            "position": 2
+        }
+    }
+]

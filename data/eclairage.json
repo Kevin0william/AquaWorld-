@@ -65,7 +65,7 @@
         },
         "imageMatch": "concept",
         "homepage": {
-            "featured": true,
+            "featured": false,
             "rare": false,
             "position": 2
         }
@@ -98,7 +98,7 @@
         },
         "imageMatch": "concept",
         "homepage": {
-            "featured": false,
+            "featured": true,
             "rare": false,
             "position": 3
         }

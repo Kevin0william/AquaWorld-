@@ -2,7 +2,7 @@
         "id": "tropica-premium-nutrition-125ml",
         "name": "Tropica Premium Nutrition – Engrais liquide pour plantes aquatiques",
         "brand": "Tropica",
-        "description": "Offrez à vos plantes aquatiques un apport nutritif essentiel grâce au Tropica Premium Nutrition. Cet engrais liquide concentré stimule la croissance des plantes, favorise des feuilles saines et des couleurs éclatantes, tout en contribuant à équilibrer l’aquarium planté. Facile à doser, chaque pression du flacon (≈2 ml) enrichit 1000 litres d'eau en nutriments, garantissant un environnement riche et stable pour vos végétaux. Idéal pour les aquariums d'eau douce plantés, il aide à maintenir un équilibre naturel et esthétique. AquaWorld – Prenez soin de vos plantes aquatiques !",
+        "description": "Offrez à vos plantes aquatiques un apport nutritif essentiel grâce au Tropica Premium Nutrition. Cet engrais liquide apporte les oligo-éléments et nutriments nécessaires à une croissance saine et à de belles couleurs. Facile à doser, il convient aux aquariums d'eau douce plantés et contribue à maintenir un environnement équilibré pour les végétaux. Respectez les indications de dosage figurant sur le flacon.",
         "price": 7.9,
         "currency": "EUR",
         "images": [
@@ -12,22 +12,22 @@
         "subcategory": "ENGRAIS",
         "attributes": {
             "type": "Engrais liquide",
-            "dosage": "2 ml pour 1000 L (1 pression)",
             "compatibilite": "Aquariums plantés d'eau douce",
-            "utilisation": "Nutrition des plantes aquatiques"
+            "utilisation": "Nutrition des plantes aquatiques",
+            "contenance": "125 ml"
         },
         "imageMatch": "concept",
         "homepage": {
             "featured": false,
             "rare": false,
-            "position": 1
+            "position": 15
         }
     },
     {
         "id": "api-test-kit-gh-kh",
         "name": "API GH & KH Test Kit – Test de la dureté de l'eau",
         "brand": "API",
-        "description": "Surveillez facilement la qualité de l'eau de votre aquarium avec le kit de test GH & KH d'API. Il permet de mesurer précisément la dureté totale (GH) et la dureté carbonatée (KH) de l'eau, deux paramètres essentiels pour la santé des poissons et des plantes. Le GH indique la concentration en calcium et magnésium, tandis que le KH renseigne sur la stabilité du pH. Ce kit complet comprend tous les éléments nécessaires : solutions de test GH et KH, deux éprouvettes graduées et une notice explicative. Utilisez-le régulièrement pour ajuster vos paramètres d’eau et maintenir un équilibre optimal dans votre bac. AquaWorld – Contrôlez facilement la qualité de votre eau !",
+        "description": "Surveillez la dureté de l'eau de votre aquarium avec le kit API GH & KH. Il permet de mesurer la dureté totale (GH), liée notamment au calcium et au magnésium, ainsi que la dureté carbonatée (KH), importante pour la stabilité du pH. Le coffret comprend les solutions de test, deux éprouvettes et une notice explicative pour réaliser vos contrôles.",
         "price": 19.9,
         "currency": "EUR",
         "images": [
@@ -38,21 +38,21 @@
         "attributes": {
             "type": "Kit de test GH/KH",
             "parametres": "GH (dureté totale) et KH (dureté carbonatée)",
-            "inclus": "Solutions GH & KH, 2 éprouvettes, notice",
-            "utilisation": "Contrôle de la dureté et de la stabilité du pH"
+            "inclus": "Solutions GH et KH, 2 éprouvettes, notice",
+            "utilisation": "Contrôle de la dureté et suivi de la stabilité du pH"
         },
         "imageMatch": "concept",
         "homepage": {
             "featured": true,
             "rare": false,
-            "position": 2
+            "position": 17
         }
     },
     {
         "id": "aqualabs-master-test-kit",
         "name": "AQUALABS Master Aquarium Test Kit – Coffret complet d'analyse de l'eau",
         "brand": "AQUALABS",
-        "description": "Gardez un œil sur la qualité de votre aquarium grâce au coffret AQUALABS Master Test Kit. Il permet d’analyser en toute simplicité cinq paramètres clés : le pH, les nitrites (NO₂), l’ammoniac (NH₃/NH₄), les phosphates (PO₄) et les nitrates (NO₃). Ce kit complet contient les réactifs liquides nécessaires pour chaque test, ainsi que plusieurs éprouvettes de mesure, une pipette de prélèvement et une mallette de transport. En détectant rapidement les déséquilibres de l'eau, vous prévenez les risques pour la faune et la flore aquatiques et assurez un environnement sain à vos habitants. AquaWorld – Surveillez votre aquarium en toute confiance !",
+        "description": "Gardez le contrôle de la qualité de votre aquarium grâce au coffret AQUALABS Master Test Kit. Il permet d'analyser cinq paramètres essentiels : le pH, les nitrites, l'ammoniac, les phosphates et les nitrates. Ses réactifs et accessoires de mesure facilitent le suivi des paramètres de l'eau et aident à repérer les déséquilibres susceptibles d'affecter les poissons et les plantes.",
         "price": 54.9,
         "currency": "EUR",
         "images": [
@@ -61,9 +61,9 @@
         "category": "ENTRETIEN",
         "subcategory": "KIT_ANALYSE",
         "attributes": {
-            "type": "Coffret test complet",
+            "type": "Coffret de tests",
             "parametres": "pH, nitrites, ammoniac, phosphates et nitrates",
-            "inclus": "Réactifs pour 5 paramètres, éprouvettes, pipette, mallette",
+            "inclus": "Réactifs pour 5 paramètres, éprouvettes, pipette et mallette (selon coffret)",
             "utilisation": "Analyse de la qualité de l'eau"
         },
         "imageMatch": "concept",
@@ -71,6 +71,398 @@
             "featured": false,
             "rare": false,
             "position": 3
+        }
+    },
+    {
+        "id": "aquaneat-digital-aquarium-thermometer",
+        "name": "Thermomètre numérique AQUANEAT pour aquarium",
+        "brand": "AQUANEAT",
+        "description": "Surveillez facilement la température de votre aquarium avec le thermomètre numérique AQUANEAT. Son écran LCD offre une lecture claire tandis que sa sonde déportée mesure la température de l'eau. Compact et pratique, il dispose d'un câble flexible et d'une ventouse pour faciliter son installation. L'affichage peut être sélectionné en degrés Celsius ou Fahrenheit.",
+        "price": 9.89,
+        "currency": "EUR",
+        "images": [
+            "images/entretien/4-1.png"
+        ],
+        "category": "ENTRETIEN",
+        "subcategory": "THERMOMETRE",
+        "attributes": {
+            "type": "Thermomètre numérique à sonde",
+            "affichage": "LCD",
+            "unites": "°C et °F",
+            "installation": "Sonde déportée avec ventouse",
+            "utilisation": "Surveillance de la température de l'eau"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 4
+        }
+    },
+    {
+        "id": "tds-ec-digital-meter",
+        "name": "Testeur numérique TDS & EC pour aquarium",
+        "brand": "Générique",
+        "description": "Contrôlez plusieurs paramètres de l'eau avec ce testeur numérique TDS & EC. Il mesure la concentration des solides dissous (TDS) en ppm et la conductivité électrique (EC) en µS/cm. Son écran LCD affiche également la température. Compact et simple à utiliser, il accompagne le suivi régulier de la qualité de l'eau de votre aquarium.",
+        "price": 12.8,
+        "currency": "EUR",
+        "images": [
+            "images/entretien/5-1.png"
+        ],
+        "category": "ENTRETIEN",
+        "subcategory": "TEST_EAU",
+        "attributes": {
+            "type": "Testeur numérique TDS/EC",
+            "mesures": "TDS en ppm et EC en µS/cm",
+            "affichage": "LCD avec température",
+            "fonctions": "HOLD et changement de mode SHIFT",
+            "utilisation": "Contrôle des solides dissous et de la conductivité"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 5
+        }
+    },
+    {
+        "id": "aquarium-flexible-cleaning-brush-kit",
+        "name": "Kit de brosses flexibles pour nettoyage d'aquarium",
+        "brand": "Générique",
+        "description": "Nettoyez efficacement les zones difficiles d'accès avec ce kit de brosses multifonctions. Ses différentes tailles permettent d'entretenir les tuyaux, conduits, filtres et accessoires de l'aquarium. Les tiges flexibles facilitent le passage dans les conduits tandis que les poils aident à déloger les dépôts et les impuretés.",
+        "price": 12.9,
+        "currency": "EUR",
+        "images": [
+            "images/entretien/6-1.png"
+        ],
+        "category": "ENTRETIEN",
+        "subcategory": "BROSSES_NETTOYAGE",
+        "attributes": {
+            "type": "Kit de brosses de nettoyage",
+            "composition": "Plusieurs brosses de tailles différentes",
+            "tiges": "Tiges flexibles en métal",
+            "utilisation": "Nettoyage des tuyaux, conduits, filtres et accessoires",
+            "entretien": "Réutilisable et facile à nettoyer"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 6
+        }
+    },
+    {
+        "id": "aquarium-telescopic-magnetic-glass-scraper",
+        "name": "Raclette magnétique télescopique pour vitres d'aquarium",
+        "brand": "Générique",
+        "description": "Facilitez l'entretien des vitres de votre aquarium grâce à cette raclette de nettoyage à portée extensible et fixation magnétique. Elle aide à retirer les dépôts et les algues sur les surfaces vitrées, y compris dans les zones profondes. Les lames de rechange permettent de conserver une surface de nettoyage efficace. Vérifiez la compatibilité avec l'épaisseur du verre avant utilisation.",
+        "price": 19.9,
+        "currency": "EUR",
+        "images": [
+            "images/entretien/7-1.png"
+        ],
+        "category": "ENTRETIEN",
+        "subcategory": "NETTOYAGE_VITRES",
+        "attributes": {
+            "type": "Raclette de nettoyage magnétique",
+            "portee": "Tiges métalliques extensibles",
+            "accessoires": "Lames de rechange",
+            "utilisation": "Nettoyage des vitres d'aquarium",
+            "compatibilite": "À vérifier selon l'épaisseur du verre"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 7
+        }
+    },
+    {
+        "id": "aquarium-filter-media-set",
+        "name": "Ensemble de masses filtrantes pour aquarium",
+        "brand": "Générique",
+        "description": "Complétez votre système de filtration avec cet ensemble de masses filtrantes. La ouate blanche retient les particules fines, tandis que les anneaux céramiques et les supports biologiques offrent des surfaces de colonisation aux bactéries utiles au cycle de l'azote. Une combinaison pratique pour accompagner la filtration mécanique et biologique de l'aquarium.",
+        "price": 25.9,
+        "currency": "EUR",
+        "images": [
+            "images/entretien/8-1.png"
+        ],
+        "category": "ENTRETIEN",
+        "subcategory": "MASSES_FILTRANTES",
+        "attributes": {
+            "type": "Ensemble de médias filtrants",
+            "composition": "Ouate filtrante, anneaux céramiques et supports biologiques",
+            "filtration": "Mécanique et biologique",
+            "utilisation": "Amélioration de la filtration et soutien de l'équilibre biologique"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 8
+        }
+    },
+    {
+        "id": "aquarium-magnetic-glass-cleaner",
+        "name": "Nettoyeur magnétique pour vitres d'aquarium",
+        "brand": "Générique",
+        "description": "Nettoyez les vitres de votre aquarium sans immerger les mains grâce à ce nettoyeur magnétique. Les deux parties aimantées se déplacent ensemble pour frotter les faces intérieure et extérieure du verre. Sa surface texturée aide à retirer les algues et les salissures afin de préserver une bonne visibilité dans l'aquarium.",
+        "price": 23.66,
+        "currency": "EUR",
+        "images": [
+            "images/entretien/9-1.png"
+        ],
+        "category": "ENTRETIEN",
+        "subcategory": "NETTOYAGE_VITRES",
+        "attributes": {
+            "type": "Nettoyeur magnétique pour vitres",
+            "fonctionnement": "Deux parties aimantées synchronisées",
+            "surface": "Surface de nettoyage texturée",
+            "utilisation": "Retrait des algues et salissures sur les vitres",
+            "compatibilite": "Vérifier l'épaisseur de verre recommandée"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 9
+        }
+    },
+    {
+        "id": "fluval-total-protection-500ml",
+        "name": "Conditionneur d'eau Fluval Total Protection – 500 ml",
+        "brand": "Fluval",
+        "description": "Préparez l'eau du robinet pour vos poissons avec le conditionneur Fluval Total Protection. Sa formule aide à neutraliser le chlore, les chloramines et certains métaux présents dans l'eau, tout en contribuant à protéger le revêtement cutané des poissons. Il s'utilise notamment lors des changements d'eau et de l'installation d'un nouvel aquarium. Respectez le dosage indiqué sur l'emballage.",
+        "price": 16.39,
+        "currency": "EUR",
+        "images": [
+            "images/entretien/10-1.png"
+        ],
+        "category": "ENTRETIEN",
+        "subcategory": "CONDITIONNEUR_EAU",
+        "attributes": {
+            "type": "Conditionneur d'eau",
+            "contenance": "500 ml",
+            "actions": "Traitement du chlore, des chloramines et de certains métaux",
+            "utilisation": "Préparation de l'eau du robinet et changements d'eau",
+            "dosage": "Suivre les indications du fabricant"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 10
+        }
+    },
+    {
+        "id": "aquascaping-stainless-plant-tweezers",
+        "name": "Pince de précision en acier inoxydable pour aquascaping",
+        "brand": "Générique",
+        "description": "Entretenez votre décor végétal avec cette pince de précision conçue pour la plantation en aquarium. Sa forme longue et ses extrémités fines facilitent la mise en place et le repositionnement des plantes dans le substrat, même dans les zones difficiles d'accès. Elle est également pratique pour manipuler de petits éléments de décoration.",
+        "price": 6.99,
+        "currency": "EUR",
+        "images": [
+            "images/entretien/11-1.png"
+        ],
+        "category": "ENTRETIEN",
+        "subcategory": "OUTILS_AQUASCAPING",
+        "attributes": {
+            "type": "Pince de plantation",
+            "materiau": "Acier inoxydable",
+            "longueur": "Environ 27 cm, à confirmer selon le modèle",
+            "utilisation": "Plantation et entretien des plantes aquatiques"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 11
+        }
+    },
+    {
+        "id": "aquascaping-stainless-plant-scissors",
+        "name": "Ciseaux de précision pour plantes d'aquarium",
+        "brand": "Générique",
+        "description": "Taillez et entretenez vos plantes aquatiques avec ces ciseaux de précision. Leurs longues lames fines facilitent l'accès aux zones densément plantées et permettent de réaliser des coupes maîtrisées sur les plantes et les mousses. Un outil pratique pour conserver un paysage aquatique harmonieux.",
+        "price": 9.99,
+        "currency": "EUR",
+        "images": [
+            "images/entretien/12-1.png"
+        ],
+        "category": "ENTRETIEN",
+        "subcategory": "OUTILS_AQUASCAPING",
+        "attributes": {
+            "type": "Ciseaux de taille",
+            "materiau": "Acier inoxydable",
+            "lames": "Longues et fines",
+            "longueur": "À confirmer selon le modèle",
+            "utilisation": "Taille des plantes et mousses aquatiques"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 12
+        }
+    },
+    {
+        "id": "submersible-internal-aquarium-filter",
+        "name": "Filtre interne submersible avec pompe intégrée",
+        "brand": "Générique",
+        "description": "Assurez une filtration pratique de votre aquarium avec ce filtre interne submersible équipé d'une pompe intégrée. Son système de filtration multicouche aide à retenir les impuretés, tandis que la sortie d'eau favorise la circulation dans le bac. Compact et entièrement immergé, il convient aux installations d'eau douce compatibles avec son débit.",
+        "price": 14.9,
+        "currency": "EUR",
+        "images": [
+            "images/entretien/13-1.png"
+        ],
+        "category": "ENTRETIEN",
+        "subcategory": "FILTRE_INTERNE",
+        "attributes": {
+            "type": "Filtre interne submersible",
+            "pompe": "Intégrée",
+            "filtration": "Mécanique et biologique selon les médias fournis",
+            "installation": "Entièrement immergée",
+            "utilisation": "Filtration et circulation de l'eau"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 13
+        }
+    },
+    {
+        "id": "aquarium-biological-sponge-filter",
+        "name": "Filtre éponge biologique pour aquarium",
+        "brand": "Générique",
+        "description": "Offrez une filtration douce à votre aquarium avec ce filtre éponge biologique. Sa mousse retient les particules en suspension et fournit une surface de colonisation aux bactéries bénéfiques. Alimenté par une pompe à air (non nécessairement incluse), il crée un mouvement d'eau modéré, adapté notamment aux aquariums accueillant des alevins ou des crevettes.",
+        "price": 8.9,
+        "currency": "EUR",
+        "images": [
+            "images/entretien/14-1.png"
+        ],
+        "category": "ENTRETIEN",
+        "subcategory": "FILTRE_EPONGE",
+        "attributes": {
+            "type": "Filtre éponge biologique",
+            "media": "Mousse filtrante",
+            "alimentation": "Pompe à air requise, à vérifier si incluse",
+            "filtration": "Mécanique et biologique",
+            "utilisation": "Aquariums à faible courant, crevettes et alevins"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 14
+        }
+    },
+    {
+        "id": "aquel-internal-aquarium-filter",
+        "name": "Filtre interne Aquel avec pompe électrique",
+        "brand": "Aquel",
+        "description": "Maintenez une filtration continue avec ce filtre interne Aquel équipé d'une pompe électrique et d'une mousse filtrante de grande capacité. Il capture les particules en suspension et favorise le développement des bactéries bénéfiques. Sa fixation par ventouses facilite l'installation et le retrait pour l'entretien.",
+        "price": 19.9,
+        "currency": "EUR",
+        "images": [
+            "images/entretien/15-1.png"
+        ],
+        "category": "ENTRETIEN",
+        "subcategory": "FILTRE_INTERNE",
+        "attributes": {
+            "type": "Filtre interne",
+            "marque": "Aquel",
+            "pompe": "Électrique intégrée",
+            "media": "Mousse filtrante lavable et réutilisable",
+            "filtration": "Mécanique et biologique",
+            "installation": "Fixation par ventouses"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 2
+        }
+    },
+    {
+        "id": "reef-octopus-filtration-reactor",
+        "name": "Réacteur de filtration Reef Octopus",
+        "brand": "Reef Octopus",
+        "description": "Optimisez le traitement de l'eau de votre installation récifale avec ce réacteur de filtration Reef Octopus. Sa chambre transparente accueille des médias filtrants adaptés, mis en mouvement par une pompe de circulation. Selon le média utilisé et les réglages de fonctionnement, il peut contribuer au traitement biologique ou chimique de l'eau.",
+        "price": 189.9,
+        "currency": "EUR",
+        "images": [
+            "images/entretien/16-1.png"
+        ],
+        "category": "ENTRETIEN",
+        "subcategory": "REACTEUR_FILTRATION",
+        "attributes": {
+            "type": "Réacteur de filtration",
+            "marque": "Reef Octopus",
+            "chambre": "Transparente",
+            "pompe": "Pompe de circulation intégrée (selon modèle)",
+            "compatibilite": "Aquariums marins et récifaux selon configuration",
+            "utilisation": "Mise en circulation de médias filtrants adaptés"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 16
+        }
+    },
+    {
+        "id": "tetra-external-aquarium-filter",
+        "name": "Filtre externe Tetra pour aquarium",
+        "brand": "Tetra",
+        "description": "Équipez votre aquarium d'une filtration externe continue avec ce filtre Tetra conçu pour les volumes compatibles avec ses performances. Ses compartiments accueillent différentes masses filtrantes afin d'assurer une filtration mécanique, biologique et, selon les médias utilisés, chimique. Installé à l'extérieur du bac, il libère de l'espace à l'intérieur de l'aquarium.",
+        "price": 103.99,
+        "currency": "EUR",
+        "images": [
+            "images/entretien/17-1.png"
+        ],
+        "category": "ENTRETIEN",
+        "subcategory": "FILTRE_EXTERNE",
+        "attributes": {
+            "type": "Filtre externe",
+            "marque": "Tetra",
+            "filtration": "Mécanique, biologique et chimique selon les médias",
+            "compartiments": "Plusieurs compartiments pour masses filtrantes",
+            "pompe": "Intégrée",
+            "compatibilite": "Choisir selon le volume de l'aquarium et le débit requis"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": true,
+            "position": 1
+        }
+    },
+    {
+        "id": "hygger-uvc-aquarium-sterilizer",
+        "name": "Stérilisateur UV-C Hygger pour aquarium",
+        "brand": "Hygger",
+        "description": "Améliorez la limpidité de l'eau avec ce stérilisateur UV-C Hygger conçu pour être raccordé à un circuit de filtration compatible. La technologie UV-C aide à réduire les algues en suspension responsables de l'eau verte ainsi que certains micro-organismes présents dans l'eau. Sa minuterie propose plusieurs durées de fonctionnement selon le modèle.",
+        "price": 55.35,
+        "currency": "EUR",
+        "images": [
+            "images/entretien/18-1.png"
+        ],
+        "category": "ENTRETIEN",
+        "subcategory": "STERILISATEUR_UV",
+        "attributes": {
+            "type": "Stérilisateur UV-C",
+            "marque": "Hygger",
+            "technologie": "Rayonnement ultraviolet UV-C",
+            "minuterie": "3, 6, 12 ou 24 heures selon le modèle",
+            "installation": "Raccordement au circuit de filtration avec adaptateurs compatibles",
+            "utilisation": "Réduction des algues en suspension et de certains micro-organismes"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 18
         }
     }
 ]
