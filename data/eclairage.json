@@ -1,0 +1,140 @@
+[{
+        "id": "aquaworld-rampe-led-programmable",
+        "name": "Rampe LED Programmable pour Aquarium",
+        "brand": "AquaWorld",
+        "description": "Révélez toute la beauté de votre aquarium avec cette rampe LED programmable conçue pour offrir un éclairage puissant, homogène et maîtrisé. Son contrôleur numérique vous permet de personnaliser facilement votre environnement lumineux en définissant les horaires d'allumage et d'extinction ainsi que l'intensité de l'éclairage. Vous profitez ainsi d'un cycle lumineux adapté à votre installation, sans avoir à intervenir quotidiennement. Sa structure en aluminium assure une bonne dissipation de la chaleur et contribue à la durabilité de l'équipement. Grâce à ses supports ajustables, elle s'installe facilement sur votre aquarium et s'adapte à différentes configurations. Que vous souhaitiez valoriser les couleurs de vos poissons ou accompagner le développement de vos plantes aquatiques, cette rampe LED vous offre un contrôle pratique et précis de votre ambiance lumineuse. Faites de chaque instant d'observation une expérience visuelle encore plus agréable.",
+        "price": 79,
+        "currency": "EUR",
+        "images": [
+            "images/eclairage/1-1.png"
+        ],
+        "category": "ECLAIRAGE",
+        "subcategory": "RAMPE_LED",
+        "attributes": {
+            "type": "Rampe LED pour aquarium",
+            "technologie": "LED basse consommation",
+            "programmation": "Contrôleur numérique programmable",
+            "minuterie": "Intégrée",
+            "reglage_intensite": "Oui",
+            "horaires": "Programmation de l'allumage et de l'extinction",
+            "structure": "Aluminium",
+            "dissipation_chaleur": "Structure conçue pour favoriser la dissipation thermique",
+            "installation": "Supports ajustables",
+            "compatibilite": "Aquariums d'eau douce et, selon le modèle, d'eau de mer",
+            "utilisation": "Éclairage des poissons et des plantes aquatiques",
+            "consommation": "Basse consommation"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 4
+        }
+    },
+    {
+        "id": "aquaworld-rampe-led-rgb-programmable",
+        "name": "Rampe LED RGB Programmable pour Aquarium",
+        "brand": "AquaWorld",
+        "description": "Transformez l'atmosphère de votre aquarium avec cette rampe LED RGB programmable, pensée pour les aquariophiles qui souhaitent associer performance lumineuse et liberté de personnalisation. Grâce à la combinaison de LED blanches, bleues, rouges et vertes, elle propose un éclairage multicolore qui révèle les nuances de vos poissons, met en valeur vos plantes et donne davantage de profondeur à votre décor aquatique. Sa télécommande équipée d'un écran LCD vous permet de gérer votre éclairage sur une programmation 24/7, d'ajuster l'intensité et de sélectionner les couleurs selon vos envies. La simulation du lever et du coucher du soleil apporte une transition lumineuse progressive pour créer une ambiance plus naturelle. Ses supports extensibles facilitent l'installation sur différents formats d'aquariums. Profitez d'un aquarium qui évolue avec vos envies et composez chaque jour une atmosphère lumineuse à votre image.",
+        "price": 99.99,
+        "currency": "EUR",
+        "images": [
+            "images/eclairage/2-1.png"
+        ],
+        "category": "ECLAIRAGE",
+        "subcategory": "RAMPE_LED_RGB",
+        "attributes": {
+            "type": "Rampe LED RGB pour aquarium",
+            "technologie": "LED RGB",
+            "couleurs": [
+                "Blanc",
+                "Bleu",
+                "Rouge",
+                "Vert"
+            ],
+            "programmation": "Programmation 24/7",
+            "controle": "Télécommande avec écran LCD",
+            "reglage_intensite": "Oui",
+            "reglage_couleurs": "Oui",
+            "simulation_solaire": "Lever et coucher du soleil",
+            "supports": "Supports extensibles",
+            "compatibilite": "Aquariums d'eau douce et certains aquariums marins",
+            "consommation": "Faible consommation énergétique",
+            "duree_vie": "Conception LED longue durée",
+            "utilisation": "Éclairage personnalisable pour poissons et plantes aquatiques"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": true,
+            "rare": false,
+            "position": 2
+        }
+    },
+    {
+        "id": "aquaworld-lampe-led-suspendue",
+        "name": "Lampe LED Suspendue pour Aquarium",
+        "brand": "AquaWorld",
+        "description": "Apportez une touche de modernité et un éclairage de qualité à votre aquarium avec cette lampe LED suspendue au design élégant et compact. Son spectre lumineux complet est conçu pour accompagner la croissance des plantes aquatiques tout en révélant les couleurs naturelles de vos poissons. Grâce à son bras de fixation réglable, elle se positionne facilement au-dessus de votre aquarium afin de diffuser une lumière homogène et agréable. Sa technologie LED combine efficacité énergétique, faible dégagement de chaleur et longue durée de vie pour vous offrir une solution d'éclairage pratique au quotidien. Son esthétique discrète s'intègre harmonieusement dans votre espace et met votre paysage aquatique au premier plan. Plus qu'un équipement technique, cette lampe devient un véritable élément de mise en scène qui transforme votre aquarium en un point d'attraction élégant et apaisant.",
+        "price": 50,
+        "currency": "EUR",
+        "images": [
+            "images/eclairage/3-1.png"
+        ],
+        "category": "ECLAIRAGE",
+        "subcategory": "LAMPE_LED",
+        "attributes": {
+            "type": "Lampe LED suspendue",
+            "technologie": "LED haute luminosité",
+            "spectre": "Spectre complet",
+            "installation": "Bras de fixation réglable",
+            "reglage_hauteur": "Bras ajustable",
+            "diffusion": "Éclairage homogène",
+            "consommation": "Faible consommation énergétique",
+            "degagement_chaleur": "Faible dégagement de chaleur",
+            "duree_vie": "Longue durée de vie",
+            "design": "Compact et élégant",
+            "compatibilite": "Aquariums d'eau douce",
+            "utilisation": "Éclairage des plantes aquatiques et valorisation des poissons"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 3
+        }
+    },
+    {
+        "id": "aquaworld-eclairage-led-rgb-design",
+        "name": "Éclairage LED RGB pour Aquarium – Design Moderne",
+        "brand": "AquaWorld",
+        "description": "Donnez une nouvelle dimension visuelle à votre aquarium avec cet éclairage LED RGB AquaWorld, conçu pour révéler la richesse des couleurs de votre univers aquatique. Sa technologie multicolore permet de personnaliser l'ambiance lumineuse et de mettre en valeur les poissons, les plantes ainsi que les éléments décoratifs. Grâce à sa commande intégrée, vous pouvez sélectionner les couleurs et ajuster l'intensité selon vos préférences. Sa minuterie facilite la gestion du cycle d'éclairage, tandis que ses supports réglables assurent une installation simple et stable sur les rebords de votre aquarium. Sa finition noire élégante et discrète s'accorde naturellement avec les installations modernes. Imaginez un décor aquatique sublimé par une lumière qui correspond à votre style et à vos envies. Avec AquaWorld, chaque détail de votre aquarium mérite d'être mis en lumière.",
+        "price": 90.9,
+        "currency": "EUR",
+        "images": [
+            "images/eclairage/4-1.png"
+        ],
+        "category": "ECLAIRAGE",
+        "subcategory": "ECLAIRAGE_RGB",
+        "attributes": {
+            "type": "Éclairage LED RGB pour aquarium",
+            "technologie": "LED multicolores RGB",
+            "couleurs": "Éclairage multicolore personnalisable",
+            "controle": "Commande intégrée",
+            "reglage_couleurs": "Oui",
+            "reglage_intensite": "Oui",
+            "minuterie": "Intégrée",
+            "supports": "Supports réglables",
+            "installation": "Fixation sur les rebords de l'aquarium",
+            "finition": "Noire",
+            "design": "Moderne et contemporain",
+            "compatibilite": "Aquariums d'eau douce",
+            "utilisation": "Mise en valeur des poissons, plantes et décorations"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 1
+        }
+    }
+]

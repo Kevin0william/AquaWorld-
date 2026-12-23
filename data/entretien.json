@@ -1,0 +1,76 @@
+[{
+        "id": "tropica-premium-nutrition-125ml",
+        "name": "Tropica Premium Nutrition – Engrais liquide pour plantes aquatiques",
+        "brand": "Tropica",
+        "description": "Offrez à vos plantes aquatiques un apport nutritif essentiel grâce au Tropica Premium Nutrition. Cet engrais liquide concentré stimule la croissance des plantes, favorise des feuilles saines et des couleurs éclatantes, tout en contribuant à équilibrer l’aquarium planté. Facile à doser, chaque pression du flacon (≈2 ml) enrichit 1000 litres d'eau en nutriments, garantissant un environnement riche et stable pour vos végétaux. Idéal pour les aquariums d'eau douce plantés, il aide à maintenir un équilibre naturel et esthétique. AquaWorld – Prenez soin de vos plantes aquatiques !",
+        "price": 7.9,
+        "currency": "EUR",
+        "images": [
+            "images/entretien/1-1.png"
+        ],
+        "category": "ENTRETIEN",
+        "subcategory": "ENGRAIS",
+        "attributes": {
+            "type": "Engrais liquide",
+            "dosage": "2 ml pour 1000 L (1 pression)",
+            "compatibilite": "Aquariums plantés d'eau douce",
+            "utilisation": "Nutrition des plantes aquatiques"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 1
+        }
+    },
+    {
+        "id": "api-test-kit-gh-kh",
+        "name": "API GH & KH Test Kit – Test de la dureté de l'eau",
+        "brand": "API",
+        "description": "Surveillez facilement la qualité de l'eau de votre aquarium avec le kit de test GH & KH d'API. Il permet de mesurer précisément la dureté totale (GH) et la dureté carbonatée (KH) de l'eau, deux paramètres essentiels pour la santé des poissons et des plantes. Le GH indique la concentration en calcium et magnésium, tandis que le KH renseigne sur la stabilité du pH. Ce kit complet comprend tous les éléments nécessaires : solutions de test GH et KH, deux éprouvettes graduées et une notice explicative. Utilisez-le régulièrement pour ajuster vos paramètres d’eau et maintenir un équilibre optimal dans votre bac. AquaWorld – Contrôlez facilement la qualité de votre eau !",
+        "price": 19.9,
+        "currency": "EUR",
+        "images": [
+            "images/entretien/2-1.png"
+        ],
+        "category": "ENTRETIEN",
+        "subcategory": "TEST_EAU",
+        "attributes": {
+            "type": "Kit de test GH/KH",
+            "parametres": "GH (dureté totale) et KH (dureté carbonatée)",
+            "inclus": "Solutions GH & KH, 2 éprouvettes, notice",
+            "utilisation": "Contrôle de la dureté et de la stabilité du pH"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": true,
+            "rare": false,
+            "position": 2
+        }
+    },
+    {
+        "id": "aqualabs-master-test-kit",
+        "name": "AQUALABS Master Aquarium Test Kit – Coffret complet d'analyse de l'eau",
+        "brand": "AQUALABS",
+        "description": "Gardez un œil sur la qualité de votre aquarium grâce au coffret AQUALABS Master Test Kit. Il permet d’analyser en toute simplicité cinq paramètres clés : le pH, les nitrites (NO₂), l’ammoniac (NH₃/NH₄), les phosphates (PO₄) et les nitrates (NO₃). Ce kit complet contient les réactifs liquides nécessaires pour chaque test, ainsi que plusieurs éprouvettes de mesure, une pipette de prélèvement et une mallette de transport. En détectant rapidement les déséquilibres de l'eau, vous prévenez les risques pour la faune et la flore aquatiques et assurez un environnement sain à vos habitants. AquaWorld – Surveillez votre aquarium en toute confiance !",
+        "price": 54.9,
+        "currency": "EUR",
+        "images": [
+            "images/entretien/3-1.png"
+        ],
+        "category": "ENTRETIEN",
+        "subcategory": "KIT_ANALYSE",
+        "attributes": {
+            "type": "Coffret test complet",
+            "parametres": "pH, nitrites, ammoniac, phosphates et nitrates",
+            "inclus": "Réactifs pour 5 paramètres, éprouvettes, pipette, mallette",
+            "utilisation": "Analyse de la qualité de l'eau"
+        },
+        "imageMatch": "concept",
+        "homepage": {
+            "featured": false,
+            "rare": false,
+            "position": 3
+        }
+    }
+]
